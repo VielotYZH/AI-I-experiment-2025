@@ -148,5 +148,5 @@ def plot_cm(y_true, y_pred, title, filename):
 
 plot_cm(y_target_test, svm_preds, "Baseline (SVM) Confusion Matrix", "cm_svm.png")
 plot_cm(y_target_test, preds_zs, "BERT (Zero-shot) Confusion Matrix", "cm_bert_zs.png")
-plot_cm(y_target_test, preds_adapt, "BERT (Adapt) Confusion Matrix", "cm_bert_adapt,png")
+plot_cm(y_target_test, preds_adapt, "BERT (Adapt) Confusion Matrix", "cm_bert_adapt.png")
 print("\n>>> 混淆矩阵图已保存为 cm_svm.png, cm_bert_zs.png, cm_bert_adapt.png")
